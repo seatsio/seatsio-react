@@ -1629,14 +1629,13 @@
   integrity sha512-TvZbIpeKqGQQ7X0zSCvPH9riMSFQFSggnfBjFZ1mEoILW+UuXCKwOoPcgjMwiUtRqFZ8jWhPJc4um14vC6I4ag==
 
 "@seatsio/seatsio-react@link:./..":
-  version "15.52.0"
-  dependencies:
-    "@seatsio/seatsio-types" "6.41.0"
+  version "0.0.0"
+  uid ""
 
-"@seatsio/seatsio-types@6.41.0":
-  version "6.41.0"
-  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.41.0.tgz#63842b044cbfea74eac2b5ff75dbc785dcd40cfe"
-  integrity sha512-L8YydH7aQt8jqqCLNWfEtiRduR+L+HRtwjpbPozb5h+qY9aIHKooX9nZLYOPTEAY3kUjYOxqU/3hFJgyQPJviA==
+"@seatsio/seatsio-types@6.42.0":
+  version "6.42.0"
+  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.42.0.tgz#2e465af5c0999a3c6ed3b8446a06dc1f818650f8"
+  integrity sha512-1h54MuKZFoYay+x1qVB034vpXy/reczPfVtZKNcm7svK6l3RcWe3rparGj+KhFUzSmrLpGXb9sOezUwrj3zLAw==
 
 "@sinclair/typebox@^0.24.1":
   version "0.24.52"

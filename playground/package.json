@@ -5,10 +5,10 @@
   "dependencies": {
     "@seatsio/seatsio-react": "link:./..",
     "@types/node": "26.6.11",
-    "@types/react": "18.2.30",
+    "@types/react": "19.3.3",
     "@types/react-dom": "18.2.14",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-scripts": "5.0.1",
     "typescript": "4.9.5"
   },

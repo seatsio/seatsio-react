@@ -1013,10 +1013,10 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz#e3fcee093fbb5ce765e1ad088ff4de2889f6f9be"
   integrity sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==
 
-"@seatsio/seatsio-types@6.44.0":
-  version "6.44.0"
-  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.44.0.tgz#6dcc36203ad5995fd04719106062a4e478ffec30"
-  integrity sha512-Tl5Ry3J3wt5f56UpwbDeqJCr7i2P9jn6HoXhpTImF++AGRUFXLo3KMQim0GMEhLMaqY3BS8Mf7za3zgH8l/1rA==
+"@seatsio/seatsio-types@6.45.0":
+  version "6.45.0"
+  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.45.0.tgz#46ef11ea126c0b92cd340929262e31efe10858de"
+  integrity sha512-V159/ilEzaQiBizfIVbsZY/PhmWU45pteNstYH32cI6szBZHYTQb9qoeUGFvE/ljXAlBGNUAOulxIJ1vegDBGg==
 
 "@sinclair/typebox@^0.34.0":
   version "0.34.37"

@@ -1632,10 +1632,10 @@
   version "0.0.0"
   uid ""
 
-"@seatsio/seatsio-types@6.43.0":
-  version "6.43.0"
-  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.43.0.tgz#f28fb1640f291e65bde481ae45aacd18eea58bff"
-  integrity sha512-74Hc6wqISNhRSoI+piFcf/MzUcJCZiolTckPRDTfyKM7f7cBynaCYeUcft09yshaQj+Yy9MS2mqymI4g7HAKuA==
+"@seatsio/seatsio-types@6.44.0":
+  version "6.44.0"
+  resolved "https://registry.yarnpkg.com/@seatsio/seatsio-types/-/seatsio-types-6.44.0.tgz#6dcc36203ad5995fd04719106062a4e478ffec30"
+  integrity sha512-Tl5Ry3J3wt5f56UpwbDeqJCr7i2P9jn6HoXhpTImF++AGRUFXLo3KMQim0GMEhLMaqY3BS8Mf7za3zgH8l/1rA==
 
 "@sinclair/typebox@^0.24.1":
   version "0.24.52"

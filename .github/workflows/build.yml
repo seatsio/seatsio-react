@@ -23,9 +23,24 @@ jobs:
           timezone: Europe/Brussels
       - run: yarn test
 
+  playground:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: yarn install
+      - run: yarn build
+      - run: yarn install
+        working-directory: playground
+      - run: yarn build
+        working-directory: playground
+
   notify-slack-success:
     runs-on: ubuntu-latest
-    needs: [build]
+    needs: [build, playground]
     if: success() && github.ref == 'refs/heads/master'
     steps:
       - uses: seatsio/seatsio-github-actions/slack-notify-clientlib-build-success@v2
@@ -34,7 +49,7 @@ jobs:
 
   notify-slack-failure:
     runs-on: ubuntu-latest
-    needs: [build]
+    needs: [build, playground]
     if: failure() && github.ref == 'refs/heads/master'
     steps:
       - uses: seatsio/seatsio-github-actions/slack-notify-build-failure@v2

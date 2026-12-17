@@ -56,13 +56,26 @@ label {
   color: var(--muted-color);
 }
 
-select {
+select,
+button {
   padding: 4px 8px;
   border: 1px solid var(--border-color);
   border-radius: 6px;
   background: var(--background-color);
   color: var(--text-color);
   font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--chip-color);
+}
+
+button:active {
+  background: var(--border-color);
 }
 
 #chart {
@@ -85,6 +98,29 @@ li {
   background: var(--chip-color);
 }
 
-.empty {
+.counter {
+  color: var(--muted-color);
+}
+
+.counter strong {
+  display: inline-block;
+  min-width: 2ch;
+  border-radius: 4px;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.counter .changed {
+  animation: flash 1s ease-out;
+}
+
+@keyframes flash {
+  from {
+    background: #3b82f6;
+    color: #ffffff;
+  }
+}
+
+.muted {
   color: var(--muted-color);
 }

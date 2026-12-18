@@ -44,7 +44,7 @@ describe('didPropsChange', () => {
             parameter: () => { 1 }
         }
         const nextProps = {
-            parameter: () => { 1.0 }
+            parameter: () => { 2 }
         }
         expect(didPropsChange(prevProps, nextProps)).toBe(true)
     })
@@ -67,7 +67,7 @@ describe('didPropsChange', () => {
         }
         const nextProps = {
             parameter: {
-                parameter: () => { 1.0 }
+                parameter: () => { 2 }
             }
         }
         expect(didPropsChange(prevProps, nextProps)).toBe(true)

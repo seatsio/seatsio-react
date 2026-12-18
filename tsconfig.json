@@ -10,7 +10,7 @@
     "allowJs": true,
     "moduleResolution": "bundler",
     "esModuleInterop": true,
-    "types": ["@seatsio/seatsio-types", "jest"]
+    "types": ["@seatsio/seatsio-types", "vitest/globals"]
   },
   "include": [
       "./src",

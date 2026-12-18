@@ -16,7 +16,7 @@
   },
   "scripts": {
     "build": "tsdown",
-    "test": "jest --rootDir ./src/test"
+    "test": "tsc --noEmit && vitest run"
   },
   "author": {
     "name": "mroloux"
@@ -34,17 +34,16 @@
   "devDependencies": {
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "15.0.7",
-    "@types/jest": "30.0.0",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
-    "jest": "30.5.2",
-    "jest-environment-jsdom": "30.5.2",
+    "jsdom": "29.1.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "semver": "7.8.6",
-    "ts-jest": "29.4.15",
     "tsdown": "0.23.7",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2",
     "zx": "8.8.5"
   }
 }

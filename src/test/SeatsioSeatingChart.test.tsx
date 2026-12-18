@@ -82,7 +82,7 @@ describe('SeatsioSeatingChart', () => {
     })
 
     it('destroys itself after unmounting', () => {
-        let mockedDestroy = jest.fn()
+        let mockedDestroy = vi.fn()
         seatsioMock.SeatingChart.prototype.destroy = mockedDestroy
 
         return new Promise<void>(resolve => {
@@ -102,7 +102,7 @@ describe('SeatsioSeatingChart', () => {
     })
 
     it('does not destroy itself after unmounting if already destroyed', () => {
-        let mockedDestroy = jest.fn()
+        let mockedDestroy = vi.fn()
         seatsioMock.SeatingChart.prototype.destroy = mockedDestroy
 
         return new Promise<void>(resolve => {

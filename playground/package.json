@@ -5,7 +5,7 @@
   "type": "module",
   "dependencies": {
     "@seatsio/seatsio-react": "link:./..",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "18.2.30",
     "@types/react-dom": "18.2.14",
     "react": "18.3.1",
@@ -17,7 +17,7 @@
     "build": "tsc && vite build"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "6.3.1",
-    "vite": "8.4.4"
+    "@vitejs/plugin-react": "6.4.0",
+    "vite": "8.4.6"
   }
 }

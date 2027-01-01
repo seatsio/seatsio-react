@@ -36,7 +36,7 @@
     "@testing-library/react": "15.0.7",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
-    "jsdom": "29.1.1",
+    "jsdom": "31.3.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "semver": "7.8.6",
